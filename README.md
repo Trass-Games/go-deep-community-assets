@@ -47,4 +47,4 @@ Six official in-game screenshots at 2560 × 1440, ready to use in videos, thumbn
 
 These assets are free to use for non-commercial fan content about Trass Games, such as posts, videos, artwork, streams, profile pictures and thumbnails. Please don't sell them or redistribute them on their own. The full terms are in the [Trass Games License Agreement](LICENSE.md).
 
-Yeeps® is a registered trademark of Trass Games Inc.
+Yeeps® and Go Deep™ are registered trademarks of Trass Games Inc.
