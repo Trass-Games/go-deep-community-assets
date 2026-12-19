@@ -1,0 +1,16 @@
+1.0.0
+Added rig
+
+1.0.1
+Added a bunch of features
+
+1.1.0
+- Death Eyes
+- Eyebrows
+- Cosmetics
+- Player Material is one material
+- Toon Shader
+- IK-FK Switch
+- Easy Eyelid Movement
+- Easy Eye Movement
+- and more! (i forgot)
