@@ -14,3 +14,13 @@ Added a bunch of features
 - Easy Eyelid Movement
 - Easy Eye Movement
 - and more! (i forgot)
+
+1.1.1
+- Improved clarity on IK Poles
+- Added armature control to bow
+- New cosmetics! (Go Deep v0.1.4)
+- basically all the items and resources!
+- - there are custom setups for the bow, bucket, hand-held radio and crossbow.
+- all blocks in the game!!
+
+
