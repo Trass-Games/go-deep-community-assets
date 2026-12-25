@@ -22,5 +22,4 @@ Added a bunch of features
 - basically all the items and resources!
 - - there are custom setups for the bow, bucket, hand-held radio and crossbow.
 - all blocks in the game!!
-
-
+- Stretch bones for the head and torso
